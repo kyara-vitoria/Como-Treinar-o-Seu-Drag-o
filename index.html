@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 | Os Cavaleiros do Agro - Como Treinar o Seu Dragão</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header id="main-header">
+        <div class="logo">🐉 AGROBERK</div>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#raizes">Raízes</a></li>
+                <li><a href="#sustentabilidade">Natureza</a></li>
+                <li><a href="#inovacao">Inovação</a></li>
+                <li><a href="#comunidade">Vila</a></li>
+            </ul>
+            <div class="menu-hamburger" id="menu-toggle">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <!-- Imagem de fundo colocada via estilo inline para garantir que carregue sem erro de bloqueio -->
+    <section id="hero" style="background: url('https://picsum.photos/id/15/1920/1080') no-repeat center center/cover; background-attachment: fixed;">
+        <div class="hero-content">
+            <span class="hero-tag">Concurso Agrinho 2026 - Paraná</span>
+            <h1 class="hero-title">Como Treinar o<br>Seu <span class="typewriter" id="typewriter"></span></h1>
+            <p class="hero-subtitle">Soluço não salvou Berk lutando contra os dragões, mas aprendendo a conviver com eles. Na Agricultura Familiar, o segredo é o mesmo: não lutar contra a terra, mas entender o seu ciclo para cultivar o futuro.</p>
+            <div class="btn-group">
+                <a href="#raizes" class="btn btn-fire">Iniciar o Treinamento</a>
+                <a href="#sustentabilidade" class="btn btn-ghost">Explorar a Vila</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section id="stats">
+        <div class="stats-container">
+            <div class="stat-item reveal">
+                <h2><span class="counter" data-target="77">0</span>%</h2>
+                <p>dos Alimentos no Brasil vêm do Agro Familiar</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2><span class="counter" data-target="380">0</span> Mil</h2>
+                <p>Estabelecimentos só no Paraná</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2><span class="counter" data-target="10">0</span> Milhões</h2>
+                <p>de Empregos Gerados no Campo</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 1: RAÍZES -->
+    <section id="raizes" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>A Saga dos <span class="dragon-highlight">Ancestrais</span></h2>
+                <p>O conhecimento do campo, assim como os contos dos vikings, é passado de geração em geração. A memória da terra vive nas mãos calejadas do agricultor.</p>
+            </div>
+            
+            <div class="content-grid reveal">
+                <div class="grid-image">
+                    <img src="https://picsum.photos/id/180/800/600" alt="Agricultor familiar trabalhando a terra">
+                </div>
+                <div class="grid-text">
+                    <h3>O Livro dos Dragões da Agricultura</h3>
+                    <p>Na animação, o "Livro dos Dragões" guardava os segredos de cada espécie. Na vida real, o agricultor familiar carrega o "Livro da Terra": saber quando plantar, como rotacionar culturas e ler os sinais do clima.</p>
+                    <p>Essa sabedoria tradicional é o que garante a resistência do campo brasileiro, provando que a força da Agricultura Familiar está na sua capacidade de adaptação e respeito às raízes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 2: SUSTENTABILIDADE -->
+    <section id="sustentabilidade" class="section bg-dark-alt">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Os <span class="dragon-highlight">Dragões</span> do Ecossistema</h2>
+                <p>Cada elemento da natureza é como um dragão: possui um temperamento próprio. Se o agricultor o respeita, eles voam juntos; se tenta dominá-lo à força, a vila padece.</p>
+            </div>
+            
+            <div class="carousel-wrapper reveal">
+                <div class="carousel-track" id="carousel-track">
+                    <div class="dragon-slide">
+                        <img src="https://picsum.photos/id/110/800/600" alt="Solo e plantio sustentável">
+                        <div class="slide-overlay">
+                            <h3>O Solo (Gronckle)</h3>
+                            <p>Robusto e fértil. A agroecologia e o plantio direto são as rédeas para manter o solo vivo e produtivo, sem esgotar seus minerais.</p>
+                        </div>
+                    </div>
+                    <div class="dragon-slide">
+                        <img src="https://picsum.photos/id/165/800/600" alt="Água e nascente na natureza">
+                        <div class="slide-overlay">
+                            <h3>A Água (Scauldron)</h3>
+                            <p>O dragão que cuspia água fervente. A preservação das nascentes e matas ciliares garante que a água seja vida, e não destruição na época das cheias.</p>
+                        </div>
+                    </div>
+                    <div class="dragon-slide">
+                        <img src="https://picsum.photos/id/146/800/600" alt="Céu com nuvens e clima">
+                        <div class="slide-overlay">
+                            <h3>O Clima (Stormfly)</h3>
+                            <p>Ágil e imprevisível. O agricultor familiar acompanha as mudanças climáticas e usa sistemas agroflorestais para proteger sua lavoura dos ventos e geadas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-nav reveal">
+                <button class="carousel-dot active" onclick="goToSlide(0)"></button>
+                <button class="carousel-dot" onclick="goToSlide(1)"></button>
+                <button class="carousel-dot" onclick="goToSlide(2)"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 3: INOVAÇÃO -->
+    <section id="inovacao" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>A <span class="dragon-highlight">Sela</span> e o Equipamento</h2>
+                <p>Soluço revolucionou Berk quando criou a sela mecânica para o Banguela voar. No campo, a tecnologia é a nova sela que impulsiona a produção.</p>
+            </div>
+            
+            <div class="content-grid reverse reveal">
+                <div class="grid-image">
+                    <img src="https://picsum.photos/id/0/800/600" alt="Tecnologia e inovação no campo">
+                </div>
+                <div class="grid-text">
+                    <h3>O Voo da Inovação</h3>
+                    <p>O jovem agricultor do Paraná não tem medo da tecnologia. Ele usa o que há de mais moderno para potencializar o trabalho artesanal da sua família.</p>
+                    <button class="btn btn-fire" onclick="openModal('tech')" style="margin-top: 15px; padding: 10px 25px; font-size: 0.9rem;">Ver Equipamentos</button>
+                </div>
+            </div>
+
+            <div class="tech-cards reveal">
+                <div class="tech-card">
+                    <div class="tech-icon">🚁</div>
+                    <h4>Drones Agrícolas</h4>
+                    <p>Mapeamento e pulverização cirúrgica, economizando defensivos e tempo de voo.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🌡️</div>
+                    <h4>Sensores IoT</h4>
+                    <p>Leitura de umidade e temperatura do solo direto no celular do agricultor.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">☀️</div>
+                    <h4>Energia Solar</h4>
+                    <p>Placas fotovoltaicas que bombeiam água e reduzem os custos na pequena propriedade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 4: ECONOMIA E COMUNIDADE -->
+    <section id="comunidade" class="section bg-dark-alt">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>O Grande <span class="dragon-highlight">Salão</span> da Vila</h2>
+                <p>Nenhum viking sobrevive sozinho. A verdadeira força da Berk estava na união do Grande Salão. Na Agricultura Familiar, a união faz a força da Economia.</p>
+            </div>
+            
+            <div class="content-grid reveal">
+                <div class="grid-image">
+                    <img src="https://picsum.photos/id/225/800/600" alt="Feira de agricultura familiar e união comunitária">
+                </div>
+                <div class="grid-text">
+                    <h3>Cooperativismo e Feiras</h3>
+                    <p>Assim como os vikings compartilhavam o ouro e a comida nas festas, o Agricultor Familiar fortalece a economia através das feiras livres, cooperativas e venda direta ao consumidor.</p>
+                    <p>Comprar da Agricultura Familiar é garantir que o dinheiro circule na própria vila, criando emprego e mantendo as famílias no campo com dignidade. É o trueque moderno que sustenta o Paraná.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Equipamentos do Cavaleiro</h3>
+                <button class="close-modal" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Conteúdo via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">AGROBERK</div>
+        <p class="viking-quote">"Aquele que planta colhe. Aquele que treina, voa."</p>
+        <p>Projeto Agrinho 2026 | Educação Digital - 1º Ano Ensino Médio</p>
+        <p>Desenvolvido com 🐉 e 💚 no Estado do Paraná</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
